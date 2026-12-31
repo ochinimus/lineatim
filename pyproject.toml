@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lineatim"
+dynamic = ["version"]
+description = "See what a Python function did, line by line, and how its variables changed. Async functions too."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["debug", "debugger", "trace", "async", "asyncio", "pysnooper", "logging"]
+
+[project.urls]
+Homepage = "https://github.com/ochinimus/lineatim"
+
+[project.scripts]
+lineatim = "lineatim:main"
+
+[tool.setuptools]
+py-modules = ["lineatim"]
+
+[tool.setuptools.dynamic]
+version = { attr = "lineatim.__version__" }
